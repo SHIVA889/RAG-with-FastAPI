@@ -12,3 +12,7 @@ def ingest_directory(directory="data/documents"):
     store = build_vector_store(embeddings, chunks)
     return {"Docs": len(docs), "chunks":len(chunks), "vector_store":store.__class__.__name__}
 
+if __name__ == "__main__":
+    result = ingest_directory()
+    print(result)
+    

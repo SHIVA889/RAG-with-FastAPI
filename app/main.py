@@ -13,6 +13,9 @@ from core.exceptions import register_exception_handler
 from core.logging import  get_logger, setup_logging
 from rag.retriever import Retriever
 
+
+
+
 setup_logging()
 logger = get_logger(__name__)
 

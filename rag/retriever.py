@@ -4,7 +4,7 @@ from rag.vectorstore.factory import build_vector_store
 
 class Retriever:
 
-    # Singleton / Dependency injection patter
+    # Singleton / Dependency injection pattern
     def __init__(self):
         self.store = build_vector_store(get_embeddings())
 

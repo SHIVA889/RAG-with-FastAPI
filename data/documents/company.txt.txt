@@ -1,0 +1,28 @@
+# Company Handbook & Employee Policies
+
+## 1. Working Hours & Attendance
+- **Standard Working Hours:** Monday to Friday, 9:30 AM to 6:30 PM IST (including a 1-hour lunch break).
+- **Flexible Window:** Employees may start between 8:30 AM and 10:30 AM, provided they complete 8 productive hours per day.
+- **Remote & Hybrid Policy:** Employees follow a hybrid schedule—3 days in the office (Tuesday, Wednesday, Thursday) and 2 days remote (Monday, Friday).
+- **Late Arrival:** More than 3 unapproved late arrivals in a calendar month will require a formal check-in with the reporting manager.
+
+## 2. Leave & Time-Off Policy
+- **Annual Paid Leave (Privilege Leave):** Full-time employees receive **18 days** of paid annual leave per year (credited at 1.5 days per month).
+- **Sick & Casual Leave:** Employees are entitled to **12 days** of combined sick and casual leave annually. Medical certificates are required for sick leave exceeding 2 consecutive days.
+- **Public Holidays:** The company observes **10 mandatory public holidays** and **2 optional restricted holidays** each calendar year.
+- **Leave Carry Forward:** Up to 10 unused Privilege Leaves can be carried forward to the next calendar year. Sick and casual leaves expire at year-end.
+
+## 3. Notice Period & Resignation
+- **Probation Period:** The standard probation period for all new hires is **6 months**. During probation, the notice period is **15 days** from either side.
+- **Confirmed Employees:** After confirmation, the standard notice period is **60 days** (2 months).
+- **Buyout Option:** Notice period buyout is subject to management approval and project handover completion.
+
+## 4. Reimbursements & Benefits
+- **Internet & WFH Allowance:** Remote and hybrid employees receive a monthly internet reimbursement of up to **₹1,500** upon submitting valid bills.
+- **Travel Expenses:** Approved business travel (flights, train tickets, and hotel stays) is reimbursed at actuals within 10 working days of expense submission.
+- **Health Insurance:** All full-time employees and their immediate dependents (spouse and up to 2 children) are covered under a corporate medical insurance policy worth **₹5,00,000** per annum.
+
+## 5. IT Security & Code of Conduct
+- **Device Security:** Company-issued laptops must have disk encryption enabled and auto-lock set to 5 minutes of inactivity.
+- **Data Confidentiality:** Employees must never upload internal documents, customer data, or API keys to public repositories or unauthorized third-party AI tools.
+- **Support Contact:** For HR queries, reach out to `hr@https://example.com`. For IT support, email `itsupport@https://example.com`.
